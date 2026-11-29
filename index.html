@@ -2,359 +2,683 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>322 HIT HOUSE | Ahmet Uğurluer Management</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>322 HIT HOUSE | Ahmet Uğurluer Management & Record Label</title>
+  <meta name="description" content="322 Hit House Plak Şirketi ve Ahmet Uğurluer Management resmi web sitesi. Kurtuluş Kuş, Burak Bulut ve Türkiye'nin önde gelen sanatçılarının konser, festival ve marka iş birliği yönetimi." />
+  <meta name="keywords" content="322 Hit House, 322hithouse, 322 House, Ahmet Uğurluer, Ahmet Uğurluer Management, Kurtuluş Kuş menajeri, Burak Bulut menajeri, plak şirketi, sanatçı menajerliği, konser booking" />
+  <meta name="author" content="Ahmet Uğurluer - 322 Hit House" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Sosyal Medya & Google Önizleme -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="322 HIT HOUSE | Ahmet Uğurluer Management" />
+  <meta property="og:description" content="Türkiye'nin zirvedeki sanatçılarını temsil eden ultra lüks plak şirketi ve sanatçı menajerliği." />
+  <meta property="og:image" content="322hithouse.jpeg" />
+
+  <!-- Google Yapısal Veri (Schema.org - Arama Sonuçlarında Öne Çıkma) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "322 Hit House",
+    "alternateName": ["322hithouse", "322 House", "Ahmet Uğurluer Management"],
+    "founder": {
+      "@type": "Person",
+      "name": "Ahmet Uğurluer",
+      "jobTitle": "Founder & Executive Artist Manager",
+      "telephone": "+905358747575",
+      "sameAs": "https://instagram.com"
+    },
+    "sameAs": [
+      "https://instagram.com",
+      "https://instagram.com"
+    ]
+  }
+  </script>
+
+  <link rel="icon" type="image/jpeg" href="322hithouse.jpeg" />
   <link rel="preconnect" href="https://googleapis.com">
-  <link href="https://googleapis.com/css2?family=Cinzel:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cloudflare.com">
   <style>
     :root {
-      --bg-dark: #050505;
-      --bg-card: #0c0c0e;
-      --border-luxury: rgba(255, 255, 255, 0.12);
-      --platinum: #e5e5ea;
-      --silver: #98989f;
-      --gold: #d4af37;
+      --bg-obsidian: #040405;
+      --bg-elevated: #0a0a0d;
+      --bg-glass: rgba(12, 12, 16, 0.82);
+      --gold-primary: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #996515;
+      --gold-gradient: linear-gradient(135deg, #bf953f 0%, #fcf6ba 45%, #b38728 70%, #aa771c 100%);
+      --gold-border: rgba(212, 175, 55, 0.28);
+      --gold-border-strong: rgba(212, 175, 55, 0.65);
+      --text-white: #ffffff;
+      --text-muted: #a1a1aa;
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
     body {
-      background-color: var(--bg-dark);
-      color: #ffffff;
+      background-color: var(--bg-obsidian);
+      color: var(--text-white);
       font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
+    /* Altın Seçim & Kaydırma Çubuğu */
+    ::selection { background: var(--gold-primary); color: #000; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #040405; }
+    ::-webkit-scrollbar-thumb { background: var(--gold-dark); border-radius: 3px; }
+
+    /* Üst Navigasyon */
     header {
       position: fixed; top: 0; width: 100%; z-index: 1000;
-      padding: 18px 6%;
+      padding: 16px 6%;
       display: flex; justify-content: space-between; align-items: center;
-      background: rgba(5, 5, 5, 0.88);
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--border-luxury);
+      background: rgba(4, 4, 5, 0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--gold-border);
     }
 
-    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #ffffff; }
-    .brand img { height: 48px; width: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); object-fit: cover; }
-    .brand-text { font-family: 'Cinzel', serif; font-weight: 700; letter-spacing: 3px; font-size: 1.1rem; }
-
-    nav { display: flex; align-items: center; gap: 32px; }
-    nav a {
-      color: var(--silver); text-decoration: none; font-size: 0.85rem;
-      text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
+    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .brand img {
+      height: 50px; width: 50px; border-radius: 50%;
+      border: 1.5px solid var(--gold-primary); object-fit: cover;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
     }
-    nav a:hover { color: #ffffff; }
+    .brand-info { display: flex; flex-direction: column; }
+    .brand-text {
+      font-family: 'Cinzel', serif; font-weight: 800; letter-spacing: 3px; font-size: 1.15rem;
+      background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .brand-sub { font-size: 0.65rem; letter-spacing: 2.5px; color: var(--text-muted); text-transform: uppercase; }
 
+    .desktop-nav { display: flex; align-items: center; gap: 28px; }
+    .desktop-nav a {
+      color: #e4e4e7; text-decoration: none; font-size: 0.8rem; font-weight: 500;
+      text-transform: uppercase; letter-spacing: 2px; transition: 0.3s; position: relative;
+    }
+    .desktop-nav a::after {
+      content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 1.5px;
+      background: var(--gold-gradient); transition: 0.35s;
+    }
+    .desktop-nav a:hover { color: var(--gold-light); }
+    .desktop-nav a:hover::after { width: 100%; }
+
+    .header-actions { display: flex; align-items: center; gap: 14px; }
     .lang-btn {
-      background: transparent; border: 1px solid var(--border-luxury);
-      color: #ffffff; padding: 6px 14px; border-radius: 30px; cursor: pointer;
-      font-size: 0.8rem; letter-spacing: 1px; transition: 0.3s;
+      background: rgba(212, 175, 55, 0.08); border: 1px solid var(--gold-border-strong);
+      color: var(--gold-light); padding: 7px 15px; border-radius: 2px; cursor: pointer;
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 1.5px; transition: 0.3s;
     }
-    .lang-btn:hover { background: #ffffff; color: #000000; }
-    .hero {
-      min-height: 92vh;
+    .lang-btn:hover { background: var(--gold-gradient); color: #000; }
+
+    /* Mobil Hamburger Butonu */
+    .hamburger {
+      display: none; background: transparent; border: 1px solid var(--gold-border);
+      color: var(--gold-light); width: 44px; height: 44px; border-radius: 2px;
+      cursor: pointer; font-size: 1.2rem; align-items: center; justify-content: center;
+    }
+
+    /* Mobil Tam Ekran Çekmece Menü */
+    .mobile-menu {
+      position: fixed; inset: 0; z-index: 999;
+      background: rgba(4, 4, 5, 0.98); backdrop-filter: blur(25px);
       display: flex; flex-direction: column; justify-content: center; align-items: center;
-      text-align: center; padding: 130px 6% 60px;
-      background: radial-gradient(circle at center, #16161a 0%, #050505 70%);
-      position: relative;
+      gap: 28px; opacity: 0; pointer-events: none; transition: 0.4s ease;
+      border: 1px solid var(--gold-border);
+    }
+    .mobile-menu.open { opacity: 1; pointer-events: auto; }
+    .mobile-menu a {
+      font-family: 'Cinzel', serif; font-size: 1.5rem; color: #fff;
+      text-decoration: none; letter-spacing: 3px; text-transform: uppercase; transition: 0.3s;
+    }
+    .mobile-menu a:hover { color: var(--gold-primary); }
+    .mobile-menu .gold-divider { width: 80px; height: 1px; background: var(--gold-gradient); }
+    /* Hero Bölümü */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      text-align: center; padding: 130px 6% 80px;
+      background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, 0.11) 0%, #040405 68%);
+      position: relative; border-bottom: 1px solid var(--gold-border);
+    }
+    .hero-logo-ring {
+      padding: 6px; border-radius: 50%; border: 1px solid var(--gold-border-strong);
+      box-shadow: 0 0 70px rgba(212, 175, 55, 0.18); margin-bottom: 28px;
     }
     .hero-logo {
-      width: 135px; height: 135px; border-radius: 50%;
-      margin-bottom: 28px; box-shadow: 0 0 60px rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.22); object-fit: cover;
+      width: 135px; height: 135px; border-radius: 50%; display: block; object-fit: cover;
     }
-    .hero-tag {
+    .hero-kicker {
       font-size: 0.78rem; letter-spacing: 5px; text-transform: uppercase;
-      color: var(--silver); margin-bottom: 16px;
+      color: var(--gold-primary); margin-bottom: 16px; font-weight: 600;
     }
     .hero h1 {
-      font-family: 'Cinzel', serif; font-size: clamp(2.2rem, 5vw, 4.4rem);
-      font-weight: 700; letter-spacing: 4px; max-width: 920px; margin-bottom: 22px;
-      background: linear-gradient(180deg, #ffffff 0%, #8e8e93 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      font-family: 'Cinzel', serif; font-size: clamp(2.1rem, 5vw, 4.5rem);
+      font-weight: 800; letter-spacing: 4px; max-width: 980px; margin-bottom: 22px; line-height: 1.18;
+      background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
     .hero p {
-      max-width: 640px; color: var(--silver); font-size: 1.05rem; font-weight: 300; margin-bottom: 38px;
+      max-width: 680px; color: #d4d4d8; font-size: 1.05rem; font-weight: 300; margin-bottom: 40px;
     }
-    .hero-actions { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
 
-    .btn-primary {
-      background: #ffffff; color: #000000; padding: 15px 34px; border-radius: 2px;
-      text-decoration: none; font-weight: 600; font-size: 0.85rem; border: none; cursor: pointer;
-      letter-spacing: 2px; text-transform: uppercase; transition: 0.3s;
+    .btn-gold {
+      background: var(--gold-gradient); color: #050505; padding: 16px 34px; border-radius: 2px;
+      text-decoration: none; font-weight: 700; font-size: 0.82rem; border: none; cursor: pointer;
+      letter-spacing: 2.2px; text-transform: uppercase; transition: 0.35s;
+      display: inline-flex; align-items: center; gap: 10px;
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.22);
     }
-    .btn-primary:hover { background: #d4d4d8; transform: translateY(-2px); }
+    .btn-gold:hover { transform: translateY(-3px); box-shadow: 0 15px 38px rgba(212, 175, 55, 0.4); }
 
-    .btn-outline {
-      border: 1px solid rgba(255,255,255,0.35); color: #ffffff; padding: 15px 34px;
-      border-radius: 2px; text-decoration: none; font-size: 0.85rem;
-      letter-spacing: 2px; text-transform: uppercase; transition: 0.3s;
+    .btn-luxury-outline {
+      background: rgba(255, 255, 255, 0.02); border: 1px solid var(--gold-border-strong);
+      color: var(--gold-light); padding: 16px 34px; border-radius: 2px;
+      text-decoration: none; font-weight: 600; font-size: 0.82rem;
+      letter-spacing: 2.2px; text-transform: uppercase; transition: 0.35s;
+      display: inline-flex; align-items: center; gap: 10px;
     }
-    .btn-outline:hover { border-color: #ffffff; background: rgba(255,255,255,0.06); }
+    .btn-luxury-outline:hover { background: rgba(212, 175, 55, 0.12); transform: translateY(-3px); }
 
-    .section { padding: 100px 6%; max-width: 1440px; margin: 0 auto; }
-    .section-header { text-align: center; margin-bottom: 64px; }
-    .section-header span {
-      font-size: 0.75rem; letter-spacing: 4px; text-transform: uppercase; color: var(--silver);
+    /* Prestij Rakamları Şeridi */
+    .stats-bar {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-bottom: 1px solid var(--gold-border);
+      background: #070709;
+    }
+    .stat-item {
+      padding: 34px 20px; text-align: center; border-right: 1px solid var(--gold-border);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Cinzel', serif; font-size: 2rem; font-weight: 700;
+      background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .stat-label { font-size: 0.75rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--text-muted); margin-top: 4px; }
+
+    /* Genel Bölüm Yapısı */
+    .section { padding: 105px 6%; max-width: 1440px; margin: 0 auto; }
+    .section-header { text-align: center; margin-bottom: 65px; }
+    .section-header .subtitle {
+      font-size: 0.76rem; letter-spacing: 4.5px; text-transform: uppercase; color: var(--gold-primary); font-weight: 600;
     }
     .section-header h2 {
-      font-family: 'Cinzel', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-      letter-spacing: 3px; margin-top: 10px;
+      font-family: 'Cinzel', serif; font-size: clamp(1.85rem, 3.6vw, 2.9rem);
+      letter-spacing: 3px; margin-top: 10px; color: #fff;
+    }
+    .gold-line-center {
+      width: 90px; height: 2px; background: var(--gold-gradient); margin: 18px auto 0;
     }
 
+    /* Sanatçılar Grid & Ultra Lüks İkonlar */
     .roster-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 28px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 30px;
     }
-
     .artist-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-luxury);
+      background: var(--bg-elevated); border: 1px solid var(--gold-border);
       position: relative; overflow: hidden; cursor: pointer;
       transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .artist-card:hover {
-      transform: translateY(-8px);
-      border-color: rgba(255, 255, 255, 0.45);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.85);
+      transform: translateY(-8px); border-color: var(--gold-primary);
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.9), 0 0 25px rgba(212, 175, 55, 0.15);
     }
-    .artist-img-wrap { height: 370px; width: 100%; overflow: hidden; position: relative; background: #141416; }
-    .artist-img-wrap img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(20%); transition: 0.6s ease; }
-    .artist-card:hover .artist-img-wrap img { transform: scale(1.06); filter: grayscale(0%); }
+    .artist-badge-icon {
+      position: absolute; top: 16px; right: 16px; z-index: 5;
+      width: 38px; height: 38px; border-radius: 50%;
+      background: rgba(4, 4, 5, 0.8); backdrop-filter: blur(8px);
+      border: 1px solid var(--gold-primary);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold-light); font-size: 0.85rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+    }
+    .artist-img-wrap { height: 380px; width: 100%; overflow: hidden; position: relative; background: #111; }
+    .artist-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: 0.65s ease; }
+    .artist-card:hover .artist-img-wrap img { transform: scale(1.07); }
     .artist-overlay {
       position: absolute; inset: 0;
-      background: linear-gradient(to top, rgba(5,5,5,0.98) 6%, rgba(5,5,5,0.2) 55%, transparent 100%);
+      background: linear-gradient(to top, #040405 8%, rgba(4,4,5,0.35) 55%, transparent 100%);
     }
-    .artist-info { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; }
-    .artist-genre { font-size: 0.7rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--silver); display: block; margin-bottom: 6px; }
-    .artist-name { font-family: 'Cinzel', serif; font-size: 1.45rem; font-weight: 700; letter-spacing: 1px; }
-    .artist-hit { font-size: 0.82rem; color: #a1a1aa; margin-top: 6px; }
-    .artist-cta {
-      margin-top: 14px; display: inline-flex; align-items: center; gap: 8px;
-      font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px;
-      color: #ffffff; border-bottom: 1px solid rgba(255,255,255,0.4); padding-bottom: 3px;
+    .artist-info { position: absolute; bottom: 0; left: 0; right: 0; padding: 26px; }
+    .artist-genre {
+      font-size: 0.68rem; letter-spacing: 2.5px; text-transform: uppercase;
+      color: var(--gold-primary); font-weight: 600; display: block; margin-bottom: 6px;
     }
-    .management-section {
-      background: linear-gradient(180deg, #08080a 0%, #0d0d10 100%);
-      border-top: 1px solid var(--border-luxury);
-      border-bottom: 1px solid var(--border-luxury);
+    .artist-name { font-family: 'Cinzel', serif; font-size: 1.45rem; font-weight: 700; letter-spacing: 1px; color: #fff; }
+    .artist-hit {
+      font-size: 0.82rem; color: #d4d4d8; margin-top: 8px;
+      display: flex; align-items: center; gap: 8px;
     }
-    .mgmt-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 50px; align-items: start; }
+    .artist-hit i { color: var(--gold-primary); }
+    .artist-footer-bar {
+      margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(212, 175, 55, 0.2);
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.74rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-light);
+    }
+    /* Plak Şirketi & Vizyon Bölümü */
+    .label-showcase {
+      background: linear-gradient(180deg, #060608 0%, #0b0b0f 100%);
+      border-top: 1px solid var(--gold-border);
+      border-bottom: 1px solid var(--gold-border);
+    }
+    .label-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .luxury-feature-box {
+      background: rgba(255, 255, 255, 0.015);
+      border: 1px solid var(--gold-border);
+      padding: 40px 32px; position: relative; transition: 0.35s;
+    }
+    .luxury-feature-box:hover { border-color: var(--gold-primary); transform: translateY(-5px); }
+    .feature-icon-circle {
+      width: 56px; height: 56px; border-radius: 50%;
+      border: 1px solid var(--gold-primary);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold-light); font-size: 1.3rem; margin-bottom: 24px;
+      background: rgba(212, 175, 55, 0.07);
+    }
+    .luxury-feature-box h3 { font-family: 'Cinzel', serif; font-size: 1.25rem; letter-spacing: 1.5px; margin-bottom: 12px; color: #fff; }
+    .luxury-feature-box p { color: var(--text-muted); font-size: 0.92rem; }
 
-    .vip-card {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      padding: 44px; position: relative;
+    /* VIP Menajerlik & Altın Çizgili İletişim Bölümü */
+    .mgmt-wrapper {
+      display: grid; grid-template-columns: 1.05fr 1.15fr; gap: 45px; align-items: stretch;
     }
-    .vip-badge {
-      display: inline-block; font-size: 0.7rem; letter-spacing: 3px;
-      text-transform: uppercase; padding: 6px 14px;
-      border: 1px solid rgba(255,255,255,0.25); color: var(--platinum); margin-bottom: 22px;
+    .manager-gold-card {
+      background: linear-gradient(145deg, #0d0d11 0%, #060608 100%);
+      border: 1.5px solid var(--gold-primary);
+      padding: 48px 42px; position: relative;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.85), inset 0 0 40px rgba(212, 175, 55, 0.05);
+      display: flex; flex-direction: column; justify-content: space-between;
     }
-    .vip-card h3 { font-family: 'Cinzel', serif; font-size: 2rem; letter-spacing: 2px; margin-bottom: 6px; }
-    .vip-role { color: var(--silver); font-size: 0.95rem; margin-bottom: 28px; }
+    .manager-gold-card::before {
+      content: ''; position: absolute; inset: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.22); pointer-events: none;
+    }
+    .vip-crown-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase;
+      padding: 7px 16px; border: 1px solid var(--gold-primary);
+      color: var(--gold-light); margin-bottom: 24px; width: fit-content;
+      background: rgba(212, 175, 55, 0.08);
+    }
+    .manager-gold-card h3 {
+      font-family: 'Cinzel', serif; font-size: clamp(1.8rem, 3vw, 2.4rem);
+      letter-spacing: 2.5px; margin-bottom: 6px;
+      background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .manager-title {
+      color: #e4e4e7; font-size: 0.95rem; letter-spacing: 1px;
+      padding-bottom: 24px; margin-bottom: 26px;
+      border-bottom: 1px solid var(--gold-border);
+    }
 
-    .direct-call-box {
+    /* Ultra Lüks Direkt Arama Butonu */
+    .gold-call-action {
       display: flex; align-items: center; justify-content: space-between;
-      background: #ffffff; color: #000000; padding: 20px 26px;
-      text-decoration: none; margin-bottom: 22px; transition: 0.3s;
+      background: var(--gold-gradient); color: #050505;
+      padding: 22px 28px; text-decoration: none; border-radius: 2px;
+      margin-bottom: 24px; transition: 0.35s; position: relative; z-index: 2;
+      box-shadow: 0 12px 35px rgba(212, 175, 55, 0.25);
     }
-    .direct-call-box:hover { background: #e4e4e7; transform: translateY(-2px); }
-    .direct-call-box .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; display: block; opacity: 0.7; }
-    .direct-call-box .number { font-size: 1.35rem; font-weight: 700; letter-spacing: 1px; }
-
-    .social-links { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
-    .social-item {
-      border: 1px solid var(--border-luxury); padding: 14px 18px;
-      color: #ffffff; text-decoration: none; display: flex; align-items: center; gap: 12px;
-      font-size: 0.85rem; transition: 0.3s;
+    .gold-call-action:hover { transform: translateY(-3px); box-shadow: 0 18px 45px rgba(212, 175, 55, 0.45); }
+    .gold-call-action .call-sub { font-size: 0.7rem; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase; display: block; opacity: 0.8; }
+    .gold-call-action .call-num { font-family: 'Cinzel', serif; font-size: 1.45rem; font-weight: 800; letter-spacing: 1.5px; }
+    .call-pulse-icon {
+      width: 48px; height: 48px; border-radius: 50%; background: #050505; color: var(--gold-light);
+      display: flex; align-items: center; justify-content: center; font-size: 1.15rem;
     }
-    .social-item:hover { border-color: #ffffff; background: rgba(255,255,255,0.05); }
 
-    .booking-form { background: var(--bg-card); border: 1px solid var(--border-luxury); padding: 44px; }
-    .booking-form h4 { font-family: 'Cinzel', serif; font-size: 1.5rem; letter-spacing: 2px; margin-bottom: 8px; }
-    .booking-form p { color: var(--silver); font-size: 0.9rem; margin-bottom: 28px; }
+    .gold-socials-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; position: relative; z-index: 2; }
+    .gold-social-btn {
+      border: 1px solid var(--gold-border-strong); padding: 15px 18px;
+      color: #fff; text-decoration: none; display: flex; align-items: center; gap: 12px;
+      font-size: 0.84rem; transition: 0.3s; background: rgba(255,255,255,0.02);
+    }
+    .gold-social-btn i { color: var(--gold-primary); font-size: 1.15rem; }
+    .gold-social-btn:hover { background: rgba(212, 175, 55, 0.14); border-color: var(--gold-light); }
+
+    /* Sağ Taraf: Altın Çizgili Booking Formu */
+    .booking-gold-box {
+      background: var(--bg-elevated); border: 1px solid var(--gold-border); padding: 48px 42px;
+    }
+    .booking-gold-box h4 {
+      font-family: 'Cinzel', serif; font-size: 1.55rem; letter-spacing: 2px;
+      color: var(--gold-light); margin-bottom: 8px;
+    }
+    .booking-gold-box p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 28px; }
 
     .form-group { margin-bottom: 18px; }
     .form-group label {
-      display: block; font-size: 0.75rem; text-transform: uppercase;
-      letter-spacing: 1.5px; color: var(--silver); margin-bottom: 8px;
+      display: block; font-size: 0.72rem; text-transform: uppercase;
+      letter-spacing: 1.8px; color: var(--gold-primary); margin-bottom: 8px; font-weight: 600;
     }
     .form-group input, .form-group select, .form-group textarea {
-      width: 100%; background: #050505; border: 1px solid var(--border-luxury);
-      color: #ffffff; padding: 14px 16px; font-family: inherit; font-size: 0.95rem;
-      outline: none; transition: 0.3s;
+      width: 100%; background: #040405; border: 1px solid var(--gold-border);
+      color: #fff; padding: 14px 16px; font-family: inherit; font-size: 0.95rem;
+      outline: none; transition: 0.3s; border-radius: 2px;
     }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: #ffffff; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--gold-primary); box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+    }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
-    .btn-whatsapp {
-      width: 100%; background: #ffffff; color: #000000; border: none;
-      padding: 17px; font-weight: 700; font-size: 0.88rem;
-      letter-spacing: 2px; text-transform: uppercase; cursor: pointer;
-      display: flex; align-items: center; justify-content: center; gap: 10px;
-      transition: 0.3s; margin-top: 10px;
-    }
-    .btn-whatsapp:hover { background: #25D366; color: #000000; }
-
+    /* Modal & Footer & Mobil Uyumluluk */
     .modal {
       display: none; position: fixed; inset: 0; z-index: 2000;
-      background: rgba(0,0,0,0.92); backdrop-filter: blur(12px);
+      background: rgba(0,0,0,0.93); backdrop-filter: blur(14px);
       justify-content: center; align-items: center; padding: 20px;
     }
     .modal.active { display: flex; }
     .modal-content {
-      background: #0c0c0e; border: 1px solid rgba(255,255,255,0.2);
-      max-width: 820px; width: 100%; display: grid; grid-template-columns: 1fr 1.2fr;
-      position: relative; overflow: hidden;
+      background: #0a0a0d; border: 1.5px solid var(--gold-primary);
+      max-width: 850px; width: 100%; display: grid; grid-template-columns: 1fr 1.2fr;
+      position: relative; overflow: hidden; box-shadow: 0 0 60px rgba(212, 175, 55, 0.2);
     }
     .modal-close {
-      position: absolute; top: 18px; right: 20px; background: none; border: none;
-      color: #ffffff; font-size: 1.8rem; cursor: pointer; z-index: 10;
+      position: absolute; top: 16px; right: 20px; background: rgba(0,0,0,0.6); border: 1px solid var(--gold-border);
+      color: var(--gold-light); width: 38px; height: 38px; border-radius: 50%; font-size: 1.3rem; cursor: pointer; z-index: 10;
     }
-    .modal-img { width: 100%; height: 100%; min-height: 380px; object-fit: cover; }
-    .modal-body { padding: 40px; display: flex; flex-direction: column; justify-content: center; }
-    .modal-body h3 { font-family: 'Cinzel', serif; font-size: 2rem; margin-bottom: 12px; }
-    .modal-body p { color: var(--silver); font-size: 0.95rem; margin-bottom: 24px; }
-    .modal-socials { display: flex; gap: 14px; margin-bottom: 26px; flex-wrap: wrap; }
+    .modal-img { width: 100%; height: 100%; min-height: 400px; object-fit: cover; }
+    .modal-body { padding: 42px; display: flex; flex-direction: column; justify-content: center; }
+    .modal-body h3 { font-family: 'Cinzel', serif; font-size: 2rem; margin-bottom: 12px; color: #fff; }
+    .modal-body p { color: #d4d4d8; font-size: 0.94rem; margin-bottom: 24px; }
+    .modal-socials { display: flex; gap: 12px; margin-bottom: 26px; flex-wrap: wrap; }
     .modal-socials a {
-      color: #ffffff; border: 1px solid var(--border-luxury); padding: 10px 16px;
-      text-decoration: none; font-size: 0.85rem; transition: 0.3s;
+      color: var(--gold-light); border: 1px solid var(--gold-border-strong); padding: 10px 16px;
+      text-decoration: none; font-size: 0.82rem; transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;
     }
-    .modal-socials a:hover { background: #ffffff; color: #000000; }
+    .modal-socials a:hover { background: var(--gold-gradient); color: #000; }
 
     footer {
-      text-align: center; padding: 50px 6%; color: var(--silver); font-size: 0.82rem;
-      letter-spacing: 1.5px;
+      background: #030304; border-top: 1px solid var(--gold-border);
+      padding: 65px 6% 45px; text-align: center;
+    }
+    .footer-logo { width: 68px; height: 68px; border-radius: 50%; border: 1px solid var(--gold-primary); margin-bottom: 18px; }
+    .footer-brand { font-family: 'Cinzel', serif; font-size: 1.3rem; letter-spacing: 4px; color: var(--gold-light); margin-bottom: 10px; }
+    .footer-links { display: flex; justify-content: center; gap: 26px; flex-wrap: wrap; margin: 22px 0; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; transition: 0.3s; }
+    .footer-links a:hover { color: var(--gold-primary); }
+    .footer-copy {
+      margin-top: 26px; padding-top: 24px; border-top: 1px solid rgba(212, 175, 55, 0.15);
+      color: var(--text-muted); font-size: 0.78rem; letter-spacing: 1.8px;
     }
 
-    @media (max-width: 900px) {
-      .mgmt-grid, .modal-content { grid-template-columns: 1fr; }
-      nav a { display: none; }
-      .form-row, .social-links { grid-template-columns: 1fr; }
+    @media (max-width: 960px) {
+      .desktop-nav { display: none; }
+      .hamburger { display: flex; }
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+      .stat-item:nth-child(1), .stat-item:nth-child(2) { border-bottom: 1px solid var(--gold-border); }
+      .label-grid, .mgmt-wrapper, .modal-content { grid-template-columns: 1fr; }
+      .manager-gold-card, .booking-gold-box { padding: 34px 24px; }
+      .form-row, .gold-socials-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
   <header>
-    <a href="#" class="brand">
+    <a href="#home" class="brand">
       <img src="322hithouse.jpeg" alt="322 Hit House Logo" onerror="this.style.display='none'">
-      <span class="brand-text">322 HIT HOUSE</span>
+      <div class="brand-info">
+        <span class="brand-text">322 HIT HOUSE</span>
+        <span class="brand-sub">AHMET UĞURLUER MANAGEMENT</span>
+      </div>
     </a>
-    <nav>
-      <a href="#roster" data-tr="Sanatçılarımız" data-en="Our Roster">Sanatçılarımız</a>
-      <a href="#management" data-tr="Menajerlik & İletişim" data-en="Management & Booking">Menajerlik & İletişim</a>
-      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">EN</button>
+
+    <nav class="desktop-nav">
+      <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+      <a href="#roster" data-tr="Sanatçılarımız" data-en="Our Artists">Sanatçılarımız</a>
+      <a href="#label" data-tr="Plak Şirketi & Vizyon" data-en="Record Label">Plak Şirketi & Vizyon</a>
+      <a href="#management" data-tr="Menajerlik & İletişim" data-en="Management & Contact">Menajerlik & İletişim</a>
     </nav>
+
+    <div class="header-actions">
+      <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">EN</button>
+      <button class="hamburger" id="hamburgerBtn" onclick="toggleMobileMenu()" aria-label="Menü">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
   </header>
 
-  <section class="hero">
-    <img src="322hithouse.jpeg" alt="322 Hit House" class="hero-logo" onerror="this.style.display='none'">
-    <div class="hero-tag" data-tr="PLAK ŞİRKETİ & SANATÇI MENAJERLİĞİ" data-en="RECORD LABEL & ARTIST MANAGEMENT">PLAK ŞİRKETİ & SANATÇI MENAJERLİĞİ</div>
-    <h1 data-tr="MÜZİĞİN ZİRVESİNİ YÖNETİYORUZ" data-en="SHAPING THE SOUND OF EXCELLENCE">MÜZİĞİN ZİRVESİNİ YÖNETİYORUZ</h1>
-    <p data-tr="322 Hit House ve Ahmet Uğurluer Management bünyesinde yer alan Türkiye'nin en güçlü sesleri, konser organizasyonları ve marka iş birlikleri."
-       data-en="Exclusive representation, live concert bookings, and brand partnerships for Turkey's leading chart-topping artists under 322 Hit House & Ahmet Uğurluer Management.">
-       322 Hit House ve Ahmet Uğurluer Management bünyesinde yer alan Türkiye'nin en güçlü sesleri, konser organizasyonları ve marka iş birlikleri.
+  <!-- Mobil Hamburger Açılır Menü -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMobileMenu()" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+    <div class="gold-divider"></div>
+    <a href="#roster" onclick="closeMobileMenu()" data-tr="Çalıştığımız Sanatçılar" data-en="Our Artists">Çalıştığımız Sanatçılar</a>
+    <div class="gold-divider"></div>
+    <a href="#label" onclick="closeMobileMenu()" data-tr="Plak Şirketi" data-en="Record Label">Plak Şirketi</a>
+    <div class="gold-divider"></div>
+    <a href="#management" onclick="closeMobileMenu()" data-tr="Menajerlik & Booking" data-en="Management & Booking">Menajerlik & Booking</a>
+    <div class="gold-divider"></div>
+    <a href="tel:+905358747575" class="btn-gold" style="font-size: 0.85rem; margin-top: 10px;">
+      <i class="fa-solid fa-phone"></i> +90 535 874 75 75
+    </a>
+  </div>
+
+  <!-- Ana Sayfa (Hero) -->
+  <section id="home" class="hero">
+    <div class="hero-logo-ring">
+      <img src="322hithouse.jpeg" alt="322 Hit House" class="hero-logo" onerror="this.style.display='none'">
+    </div>
+    <div class="hero-kicker" data-tr="322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT" data-en="322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT">
+      322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT
+    </div>
+    <h1 data-tr="MÜZİĞİN ZİRVESİNİ YÖNETİYORUZ" data-en="REPRESENTING THE PINNACLE OF MUSIC">
+      MÜZİĞİN ZİRVESİNİ YÖNETİYORUZ
+    </h1>
+    <p data-tr="Türkiye'nin en çok dinlenen sanatçılarının yapım, prodüksiyon, dünya çapında konser organizasyonları ve prestijli marka iş birliklerini tek çatı altında yönetiyoruz."
+       data-en="Leading record label and executive artist management representing chart-topping artists, global live tours, and luxury brand partnerships.">
+       Türkiye'nin en çok dinlenen sanatçılarının yapım, prodüksiyon, dünya çapında konser organizasyonları ve prestijli marka iş birliklerini tek çatı altında yönetiyoruz.
     </p>
-    <div class="hero-actions">
-      <a href="#roster" class="btn-primary" data-tr="Sanatçıları İncele" data-en="Explore Roster">Sanatçıları İncele</a>
-      <a href="#management" class="btn-outline" data-tr="Booking & İletişim" data-en="Direct Booking">Booking & İletişim</a>
+    <div class="hero-buttons">
+      <a href="#roster" class="btn-gold">
+        <i class="fa-solid fa-crown"></i>
+        <span data-tr="Çalıştığımız Sanatçılar" data-en="Explore Roster">Çalıştığımız Sanatçılar</span>
+      </a>
+      <a href="#management" class="btn-luxury-outline">
+        <i class="fa-solid fa-briefcase"></i>
+        <span data-tr="Menajerlik & Booking" data-en="Direct Booking">Menajerlik & Booking</span>
+      </a>
+      <a href="tel:+905358747575" class="btn-luxury-outline">
+        <i class="fa-solid fa-phone-volume"></i>
+        <span data-tr="Hemen Ara" data-en="Call Directly">Hemen Ara</span>
+      </a>
     </div>
   </section>
 
+  <!-- Prestij Rakamları -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-num">10+</div>
+      <div class="stat-label" data-tr="Özel Temsil Edilen Sanatçı" data-en="Exclusive Artists">Özel Temsil Edilen Sanatçı</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">3B+</div>
+      <div class="stat-label" data-tr="Dijital Dinlenme" data-en="Digital Streams">Dijital Dinlenme</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">500+</div>
+      <div class="stat-label" data-tr="Konser & Festival" data-en="Live Shows & Festivals">Konser & Festival</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">322</div>
+      <div class="stat-label" data-tr="Hit House Prodüksiyon" data-en="Hit House Production">Hit House Prodüksiyon</div>
+    </div>
+  </div>
+  <!-- Çalıştığımız Sanatçılar -->
   <section id="roster" class="section">
     <div class="section-header">
-      <span data-tr="TEMSİL ETTİĞİMİZ İSİMLER" data-en="EXCLUSIVE ROSTER">TEMSİL ETTİĞİMİZ İSİMLER</span>
+      <span class="subtitle" data-tr="RESMİ SANATÇI KADROMUZ" data-en="EXCLUSIVE ARTIST ROSTER">RESMİ SANATÇI KADROMUZ</span>
       <h2 data-tr="ÇALIŞTIĞIMIZ SANATÇILAR" data-en="OUR ARTISTS">ÇALIŞTIĞIMIZ SANATÇILAR</h2>
+      <div class="gold-line-center"></div>
     </div>
     <div class="roster-grid" id="rosterGrid"></div>
   </section>
-  <section id="management" class="management-section">
+
+  <!-- Plak Şirketi & Hizmetler -->
+  <section id="label" class="label-showcase">
     <div class="section">
       <div class="section-header">
-        <span data-tr="RESMİ TEMSİLCİLİK & REZERVASYON" data-en="OFFICIAL REPRESENTATION">RESMİ TEMSİLCİLİK & REZERVASYON</span>
-        <h2 data-tr="MENAJERLİK İLETİŞİM" data-en="EXECUTIVE MANAGEMENT">MENAJERLİK İLETİŞİM</h2>
+        <span class="subtitle" data-tr="322 HIT HOUSE EKOSİSTEMİ" data-en="322 HIT HOUSE ECOSYSTEM">322 HIT HOUSE EKOSİSTEMİ</span>
+        <h2 data-tr="PLAK ŞİRKETİ & MENAJERLİK" data-en="RECORD LABEL & MANAGEMENT">PLAK ŞİRKETİ & MENAJERLİK</h2>
+        <div class="gold-line-center"></div>
       </div>
 
-      <div class="mgmt-grid">
-        <div class="vip-card">
-          <span class="vip-badge" data-tr="KURUCU & BAŞ MENAJER" data-en="FOUNDER & EXECUTIVE MANAGER">KURUCU & BAŞ MENAJER</span>
+      <div class="label-grid">
+        <div class="luxury-feature-box">
+          <div class="feature-icon-circle"><i class="fa-solid fa-compact-disc"></i></div>
+          <h3 data-tr="322 Hit House Yapım" data-en="322 Hit House Records">322 Hit House Yapım</h3>
+          <p data-tr="Listelerin zirvesine yerleşen hit projelerin prodüksiyon, global dijital dağıtım ve telif yönetimi süreçlerini uçtan uca yönetiyoruz."
+             data-en="End-to-end music production, global digital distribution, and publishing for chart-dominating releases.">
+             Listelerin zirvesine yerleşen hit projelerin prodüksiyon, global dijital dağıtım ve telif yönetimi süreçlerini uçtan uca yönetiyoruz.
+          </p>
+        </div>
+
+        <div class="luxury-feature-box">
+          <div class="feature-icon-circle"><i class="fa-solid fa-star"></i></div>
+          <h3 data-tr="360° Sanatçı Menajerliği" data-en="360° Artist Management">360° Sanatçı Menajerliği</h3>
+          <p data-tr="Ahmet Uğurluer liderliğinde sanatçılarımızın kariyer planlaması, basın iletişimi ve kurumsal marka anlaşmalarını titizlikle kurguluyoruz."
+             data-en="Strategic career architecture, PR, and high-profile brand endorsements led personally by Ahmet Uğurluer.">
+             Ahmet Uğurluer liderliğinde sanatçılarımızın kariyer planlaması, basın iletişimi ve kurumsal marka anlaşmalarını titizlikle kurguluyoruz.
+          </p>
+        </div>
+
+        <div class="luxury-feature-box">
+          <div class="feature-icon-circle"><i class="fa-solid fa-earth-europe"></i></div>
+          <h3 data-tr="Global Konser & Booking" data-en="Global Concerts & Booking">Global Konser & Booking</h3>
+          <p data-tr="Türkiye ve Avrupa başta olmak üzere arena konserleri, festivaller, gala geceleri ve özel kurumsal etkinlik rezervasyonlarını gerçekleştiriyoruz."
+             data-en="Exclusive booking agency for arena concerts, international festivals, galas, and private luxury events.">
+             Türkiye ve Avrupa başta olmak üzere arena konserleri, festivaller, gala geceleri ve özel kurumsal etkinlik rezervasyonlarını gerçekleştiriyoruz.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- VIP Menajerlik İletişim & Booking -->
+  <section id="management" class="section">
+    <div class="section-header">
+      <span class="subtitle" data-tr="DOĞRUDAN TEMSİLCİLİK & REZERVASYON" data-en="EXECUTIVE REPRESENTATION">DOĞRUDAN TEMSİLCİLİK & REZERVASYON</span>
+      <h2 data-tr="MENAJERLİK İLETİŞİM" data-en="MANAGEMENT & BOOKING">MENAJERLİK İLETİŞİM</h2>
+      <div class="gold-line-center"></div>
+    </div>
+
+    <div class="mgmt-wrapper">
+      <!-- Sol: Altın Çerçeveli VIP Menajer Kartı -->
+      <div class="manager-gold-card">
+        <div>
+          <div class="vip-crown-tag">
+            <i class="fa-solid fa-crown"></i>
+            <span data-tr="KURUCU & BAŞ MENAJER" data-en="FOUNDER & EXECUTIVE MANAGER">KURUCU & BAŞ MENAJER</span>
+          </div>
           <h3>AHMET UĞURLUER</h3>
-          <div class="vip-role" data-tr="322 Hit House — Konser, Festival & Marka İş Birlikleri" data-en="322 Hit House — Concerts, Festivals & Brand Deals">
-            322 Hit House — Konser, Festival & Marka İş Birlikleri
+          <div class="manager-title" data-tr="322 Hit House — Resmi Konser, Festival & Marka İş Birlikleri Yetkilisi"
+               data-en="322 Hit House — Official Concerts, Festivals & Brand Partnerships Director">
+               322 Hit House — Resmi Konser, Festival & Marka İş Birlikleri Yetkilisi
           </div>
 
-          <a href="tel:+905358747575" class="direct-call-box">
+          <!-- Tek Dokunuşla Arama Kartı -->
+          <a href="tel:+905358747575" class="gold-call-action">
             <div>
-              <span class="label" data-tr="DOĞRUDAN ARAMA İÇİN TIKLAYIN" data-en="TAP TO CALL DIRECTLY">DOĞRUDAN ARAMA İÇİN TIKLAYIN</span>
-              <span class="number">+90 535 874 75 75</span>
+              <span class="call-sub" data-tr="DOĞRUDAN ARAMA İÇİN DOKUNUN" data-en="TAP TO CALL EXECUTIVE LINE">DOĞRUDAN ARAMA İÇİN DOKUNUN</span>
+              <span class="call-num">+90 535 874 75 75</span>
             </div>
-            <i class="fa-solid fa-phone-volume fa-xl"></i>
+            <div class="call-pulse-icon">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
           </a>
+        </div>
 
-          <div class="social-links">
-            <a href="https://instagram.com" target="_blank" class="social-item">
-              <i class="fa-brands fa-instagram fa-lg"></i>
+        <div>
+          <div style="font-size: 0.72rem; letter-spacing: 2.5px; color: var(--gold-primary); text-transform: uppercase; margin-bottom: 12px; font-weight: 600;"
+               data-tr="RESMİ SOSYAL MEDYA HESAPLARI" data-en="OFFICIAL INSTAGRAM PROFILES">
+               RESMİ SOSYAL MEDYA HESAPLARI
+          </div>
+          <div class="gold-socials-grid">
+            <a href="https://instagram.com" target="_blank" class="gold-social-btn">
+              <i class="fa-brands fa-instagram"></i>
               <span>@ahmet.ugurluer</span>
             </a>
-            <a href="https://instagram.com" target="_blank" class="social-item">
-              <i class="fa-brands fa-instagram fa-lg"></i>
+            <a href="https://instagram.com" target="_blank" class="gold-social-btn">
+              <i class="fa-brands fa-instagram"></i>
               <span>@322hithouse</span>
             </a>
           </div>
         </div>
+      </div>
 
-        <div class="booking-form">
-          <h4 data-tr="WHATSAPP BOOKING TALEBİ" data-en="WHATSAPP BOOKING INQUIRY">WHATSAPP BOOKING TALEBİ</h4>
-          <p data-tr="Konser, festival veya özel etkinlik talebinizi doldurun; mesajınız doğrudan Ahmet Uğurluer WhatsApp hattına iletilsin."
-             data-en="Complete the form below to send your concert, festival, or event inquiry directly to Ahmet Uğurluer via WhatsApp.">
-             Konser, festival veya özel etkinlik talebinizi doldurun; mesajınız doğrudan Ahmet Uğurluer WhatsApp hattına iletilsin.
-          </p>
+      <!-- Sağ: Altın Çizgili WhatsApp Booking Formu -->
+      <div class="booking-gold-box">
+        <h4 data-tr="WHATSAPP BOOKING & TEKLİF FORMU" data-en="WHATSAPP BOOKING INQUIRY">WHATSAPP BOOKING & TEKLİF FORMU</h4>
+        <p data-tr="Etkinlik bilgilerinizi girin; mesajınız tek tıkla doğrudan Ahmet Uğurluer WhatsApp hattına iletilsin."
+           data-en="Enter your event details below to send an instant booking request directly to Ahmet Uğurluer via WhatsApp.">
+           Etkinlik bilgilerinizi girin; mesajınız tek tıkla doğrudan Ahmet Uğurluer WhatsApp hattına iletilsin.
+        </p>
 
-          <form onsubmit="sendToWhatsApp(event)">
-            <div class="form-row">
-              <div class="form-group">
-                <label data-tr="Adınız / Kurum Adı" data-en="Your Name / Company">Adınız / Kurum Adı</label>
-                <input type="text" id="clientName" required placeholder="Örn: Elite Organizasyon">
-              </div>
-              <div class="form-group">
-                <label data-tr="Sanatçı Seçimi" data-en="Select Artist">Sanatçı Seçimi</label>
-                <select id="artistSelect" required></select>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label data-tr="Etkinlik Tarihi" data-en="Event Date">Etkinlik Tarihi</label>
-                <input type="date" id="eventDate" required>
-              </div>
-              <div class="form-group">
-                <label data-tr="Şehir / Mekan" data-en="City / Venue">Şehir / Mekan</label>
-                <input type="text" id="eventLocation" required placeholder="Örn: İstanbul / Harbiye">
-              </div>
-            </div>
-
+        <form onsubmit="sendToWhatsApp(event)">
+          <div class="form-row">
             <div class="form-group">
-              <label data-tr="Etkinlik Detayı & Notunuz" data-en="Event Details & Notes">Etkinlik Detayı & Notunuz</label>
-              <textarea id="eventNotes" rows="3" placeholder="Konser, festival, gala veya marka iş birliği detayları..."></textarea>
+              <label data-tr="Adınız / Kurum Adı" data-en="Your Name / Organization">Adınız / Kurum Adı</label>
+              <input type="text" id="clientName" required placeholder="Örn: Elite Organizasyon">
             </div>
+            <div class="form-group">
+              <label data-tr="Sanatçı Seçimi" data-en="Select Artist">Sanatçı Seçimi</label>
+              <select id="artistSelect" required></select>
+            </div>
+          </div>
 
-            <button type="submit" class="btn-whatsapp">
-              <i class="fa-brands fa-whatsapp fa-lg"></i>
-              <span data-tr="WHATSAPP İLE MENAJERE GÖNDER" data-en="SEND VIA WHATSAPP TO MANAGER">WHATSAPP İLE MENAJERE GÖNDER</span>
-            </button>
-          </form>
-        </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-tr="Etkinlik Tarihi" data-en="Event Date">Etkinlik Tarihi</label>
+              <input type="date" id="eventDate" required>
+            </div>
+            <div class="form-group">
+              <label data-tr="Şehir / Mekan" data-en="City / Venue">Şehir / Mekan</label>
+              <input type="text" id="eventLocation" required placeholder="Örn: İstanbul / Harbiye">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label data-tr="Etkinlik Detayı & Notunuz" data-en="Event Details & Message">Etkinlik Detayı & Notunuz</label>
+            <textarea id="eventNotes" rows="3" placeholder="Konser, festival, gala veya marka iş birliği detayları..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-gold" style="width: 100%; justify-content: center; margin-top: 8px;">
+            <i class="fa-brands fa-whatsapp fa-lg"></i>
+            <span data-tr="WHATSAPP İLE MENAJERE İLET" data-en="SEND VIA WHATSAPP TO MANAGER">WHATSAPP İLE MENAJERE İLET</span>
+          </button>
+        </form>
       </div>
     </div>
   </section>
+  <!-- Ultra Lüks Footer -->
   <footer>
-    © 2026 322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT. ALL RIGHTS RESERVED.
+    <img src="322hithouse.jpeg" alt="322 Hit House" class="footer-logo" onerror="this.style.display='none'">
+    <div class="footer-brand">322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT</div>
+    <div style="color: var(--gold-primary); font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase;"
+         data-tr="PLAK ŞİRKETİ • SANATÇI MENAJERLİĞİ • GLOBAL BOOKING"
+         data-en="RECORD LABEL • ARTIST MANAGEMENT • GLOBAL BOOKING">
+         PLAK ŞİRKETİ • SANATÇI MENAJERLİĞİ • GLOBAL BOOKING
+    </div>
+
+    <div class="footer-links">
+      <a href="#home" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+      <a href="#roster" data-tr="Sanatçılarımız" data-en="Artists">Sanatçılarımız</a>
+      <a href="#label" data-tr="Plak Şirketi" data-en="Record Label">Plak Şirketi</a>
+      <a href="#management" data-tr="Menajerlik İletişim" data-en="Contact">Menajerlik İletişim</a>
+      <a href="tel:+905358747575">+90 535 874 75 75</a>
+    </div>
+
+    <div class="footer-copy"
+         data-tr="© 2026 322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT. TÜM HAKLARI SAKLIDIR."
+         data-en="© 2026 322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT. ALL RIGHTS RESERVED.">
+         © 2026 322 HIT HOUSE & AHMET UĞURLUER MANAGEMENT. TÜM HAKLARI SAKLIDIR.
+    </div>
   </footer>
 
+  <!-- Sanatçı Detay Penceresi (Modal) -->
   <div class="modal" id="artistModal" onclick="if(event.target===this) closeModal()">
     <div class="modal-content">
       <button class="modal-close" onclick="closeModal()">&times;</button>
@@ -364,8 +688,9 @@
         <h3 id="modalName"></h3>
         <p id="modalBio"></p>
         <div class="modal-socials" id="modalSocials"></div>
-        <button class="btn-primary" onclick="bookThisArtist()" data-tr="Bu Sanatçı İçin Booking Talebi Oluştur" data-en="Book This Artist">
-          Bu Sanatçı İçin Booking Talebi Oluştur
+        <button class="btn-gold" onclick="bookThisArtist()">
+          <i class="fa-solid fa-calendar-check"></i>
+          <span data-tr="Bu Sanatçı İçin Booking Talebi Oluştur" data-en="Book This Artist">Bu Sanatçı İçin Booking Talebi Oluştur</span>
         </button>
       </div>
     </div>
@@ -375,6 +700,21 @@
     let currentLang = 'tr';
     let artistsData = [];
     let selectedArtistName = '';
+    const luxuryIcons = ['fa-crown', 'fa-gem', 'fa-award', 'fa-star', 'fa-compact-disc', 'fa-microphone-lines'];
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const icon = document.querySelector('#hamburgerBtn i');
+      menu.classList.toggle('open');
+      icon.className = menu.classList.contains('open') ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const icon = document.querySelector('#hamburgerBtn i');
+      menu.classList.remove('open');
+      icon.className = 'fa-solid fa-bars';
+    }
 
     async function loadArtists() {
       try {
@@ -383,14 +723,19 @@
         renderArtists();
         populateSelect();
       } catch (err) {
-        console.error('Sanatçı verisi yüklenemedi:', err);
+        console.error('Sanatçılar yüklenemedi:', err);
       }
     }
 
     function renderArtists() {
       const grid = document.getElementById('rosterGrid');
-      grid.innerHTML = artistsData.map((artist, index) => `
+      grid.innerHTML = artistsData.map((artist, index) => {
+        const iconClass = luxuryIcons[index % luxuryIcons.length];
+        return `
         <div class="artist-card" onclick="openModal(${index})">
+          <div class="artist-badge-icon" title="322 Hit House Exclusive">
+            <i class="fa-solid ${iconClass}"></i>
+          </div>
           <div class="artist-img-wrap">
             <img src="${artist.image}" alt="${artist.name}" loading="lazy">
             <div class="artist-overlay"></div>
@@ -398,11 +743,14 @@
           <div class="artist-info">
             <span class="artist-genre">${currentLang === 'tr' ? artist.genre_tr : artist.genre_en}</span>
             <div class="artist-name">${artist.name}</div>
-            <div class="artist-hit"><i class="fa-solid fa-music"></i> ${artist.top_hit}</div>
-            <div class="artist-cta">${currentLang === 'tr' ? 'Profili İncele' : 'View Profile'} <i class="fa-solid fa-arrow-right"></i></div>
+            <div class="artist-hit"><i class="fa-solid fa-compact-disc"></i> ${artist.top_hit}</div>
+            <div class="artist-footer-bar">
+              <span>${currentLang === 'tr' ? 'Sanatçı Profili' : 'Artist Profile'}</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
           </div>
         </div>
-      `).join('');
+      `}).join('');
     }
 
     function populateSelect() {
@@ -455,8 +803,8 @@
       const notes = document.getElementById('eventNotes').value;
 
       const message = currentLang === 'tr'
-        ? `Merhaba Ahmet Bey, 322 Hit House web sitesi üzerinden ulaşıyorum.%0A%0A*Sanatçı:* ${artist}%0A*Kurum/Kişi:* ${name}%0A*Tarih:* ${date}%0A*Şehir/Mekan:* ${loc}%0A*Detay:* ${notes}`
-        : `Hello Ahmet, I am reaching out via 322 Hit House official website.%0A%0A*Artist:* ${artist}%0A*Name/Company:* ${name}%0A*Date:* ${date}%0A*City/Venue:* ${loc}%0A*Details:* ${notes}`;
+        ? `Merhaba Ahmet Bey, 322 Hit House resmi web sitesi üzerinden ulaşıyorum.%0A%0A*Sanatçı:* ${artist}%0A*Kurum / Kişi:* ${name}%0A*Etkinlik Tarihi:* ${date}%0A*Şehir / Mekan:* ${loc}%0A*Detay:* ${notes}`
+        : `Hello Ahmet, I am reaching out via 322 Hit House official website.%0A%0A*Artist:* ${artist}%0A*Name / Company:* ${name}%0A*Event Date:* ${date}%0A*City / Venue:* ${loc}%0A*Details:* ${notes}`;
 
       window.open(`https://wa.me{message}`, '_blank');
     }
@@ -465,4 +813,3 @@
   </script>
 </body>
 </html>
-
