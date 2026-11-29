@@ -1,0 +1,42 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: artists
+    label: Sanatçılar (Roster)
+    path: artists.json
+    type: file
+    list: true
+    fields:
+      - name: name
+        label: Sanatçı Adı
+        type: string
+        required: true
+      - name: genre_tr
+        label: Müzik Türü (TR)
+        type: string
+      - name: genre_en
+        label: Müzik Türü (EN)
+        type: string
+      - name: top_hit
+        label: Öne Çıkan Şarkılar
+        type: string
+      - name: image
+        label: Sanatçı Fotoğrafı
+        type: image
+      - name: bio_tr
+        label: Biyografi (TR)
+        type: text
+      - name: bio_en
+        label: Biyografi (EN)
+        type: text
+      - name: instagram
+        label: Instagram Linki
+        type: string
+      - name: spotify
+        label: Spotify Linki
+        type: string
+      - name: youtube
+        label: YouTube Linki
+        type: string
